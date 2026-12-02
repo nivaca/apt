@@ -14,7 +14,7 @@ De cada paquete y arquitectura queda solo la versión más nueva. Cada programa,
 
 ## Implementación
 
-Un solo archivo, `tools/apt_repo.py`, de unas 330 líneas de Python 3.14, sin más bibliotecas que las de Python; firma con GnuPG y publica con gh, la línea de órdenes de GitHub.
+Un solo archivo, `tools/apt_repo.py`, de unas 330 líneas de Python 3.14, sin más bibliotecas que las de Python; firma con GnuPG y publica con gh, la línea de comandos de GitHub.
 
 ### Leer un paquete sin dpkg
 
